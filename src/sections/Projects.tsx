@@ -8,7 +8,7 @@ function Projects() {
   const projectsData = [
    
     {
-      image: "/2.png",
+      image: "/portfolio/2.png",
       projectName: "Space Invaders",
       projectLink: "https://games-coded.vercel.app",
       projectDescription:
@@ -24,7 +24,7 @@ function Projects() {
       },
     },
     {
-      image: "/11.png",
+      image: "/portfolio/11.png",
       projectName: "E-Med-Commerce",
       projectLink: "https://medical-products-michaelmahermilad.vercel.app/",
       projectDescription:
@@ -42,7 +42,7 @@ function Projects() {
       },
     },
     {
-      image: "/uu.png",
+      image: "/portfolio/uu.png",
       projectName: "Church Studies App",
       projectLink: "https://church-app-git.vercel.app/tests",
       projectDescription:
@@ -58,7 +58,7 @@ function Projects() {
     },
     
     {
-      image: "/4.png",
+      image: "/portfolio/4.png",
       projectName: "Shoppy Assests",
       projectLink: "https://charts-code.vercel.app/orders",
       projectDescription:
@@ -74,7 +74,7 @@ function Projects() {
     },
   
     {
-      image: "/UI.png",
+      image: "/portfolio/UI.png",
       projectName: "Nike Store",
       projectLink: "https://michaelmahermilad.github.io/Nike/#reviews",
       projectDescription:

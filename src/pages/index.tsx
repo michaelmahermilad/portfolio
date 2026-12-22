@@ -33,7 +33,7 @@ function Index() {
     <div className="app">
       <Head>
         <title>Michael Maher Portfolio</title>
-        <link rel="shortcut icon" href="/favicon.ico" />
+        <link rel="shortcut icon" href="/portfolio/favicon.ico" />
         
       </Head>
       {showContent && (

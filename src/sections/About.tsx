@@ -85,7 +85,7 @@ function About() {
           <div className="overlay"></div>
           <div className="overlay-border"></div>
           <div className="about-grid-photo-container">
-            <Image src="/YY.webp" alt="profile" fill />
+            <Image src="/portfolio/YY.webp" alt="profile" fill />
           </div>
         </div>
       </div>
