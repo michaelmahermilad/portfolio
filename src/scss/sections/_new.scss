@@ -1,0 +1,14 @@
+.new {
+    height: 66rem;
+    width: 3rem;    background-color: red;
+    color: red;
+    z-index: 888;
+    transition: all .4s linear;
+   
+&:hover{
+    width: 36rem;  
+    transform: rotate(40deg);
+}
+  }
+ 
+  

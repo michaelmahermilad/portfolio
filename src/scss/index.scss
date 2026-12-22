@@ -1,0 +1,128 @@
+@import "./variables";
+@import "./components/";
+@import "./sections/";
+.contact-page {
+    color:white ;
+width: 40vw;
+    .wrapper {
+        display: flex;
+        gap: 30px;
+        color:white ;
+
+        .contact-info {
+            flex: 1;
+            color:white ;
+
+            h2 {
+             
+                color: var(--theme-color);
+                font-size: var(--tbase);
+                font-family: var(--fira-code);
+                font-weight: 300;
+            }
+        }
+
+        .contact-form {
+            flex: 2;
+            color:white ;
+
+            h2 {
+                color: var(--theme-color);
+                font-size: var(--txbase);
+                font-family: var(--fira-code);
+                font-weight: 700;
+margin-bottom: 2rem;
+                .blue {
+                    color: var(--theme-color);
+                    font-size: var(--tbase);
+                    font-family: var(--fira-code);
+                    font-weight: 700;
+    margin-bottom: 1rem;                   
+
+                }
+            }
+
+            .card {
+                flex-direction: column;
+                align-items: flex-start;
+                color:white ;
+
+                form {
+                    width: 100%;
+
+                    .form-group {
+                        width: 100%;
+
+                        input,
+                        textarea {
+                            resize: vertical;
+                            width: 100%;
+                            padding: 20px;
+                            margin-bottom: 10px;
+                            color: rgb(41, 40, 27);
+                            font: var(--fira-code);
+                            font-weight: bolder;
+                            border: none;
+                            outline: none;
+                            border-radius: 10px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+
+@media(max-width:1200px) {
+    .contact-page .wrapper .contact-form {
+        flex: 1;
+    }
+}
+@media(max-width:1000px) {
+    .contact-page{
+        width: 80vw;
+    }}
+@media(max-width:991px) {
+    
+    .contact-page .wrapper {
+        flex-direction: column;
+    }
+}
+.mailcard {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 50px;
+    color:white ;
+
+    .card {
+        padding: 10px;
+        width: 100px;
+        height: 100px;
+        color:white ;
+
+        svg {
+            font-size: 40px;
+        }
+    }
+
+    p {
+        text-transform: lowercase;
+    }
+}
+.btn7{
+    color: var(--theme-color);
+    padding: 0.75em 2em;
+    text-decoration: none;
+    border: 1px solid var(--theme-color);
+    border-radius: 5px;
+    background-color: transparent;
+    font-family: "SF Mono", "Fira Code", "Fira Mono", "Roboto Mono", monospace;
+    font-size: var(--tsm);
+    outline: none;
+    &:hover,
+    &:focus {
+      background-color: var(--lightest-navy);
+    }
+}
