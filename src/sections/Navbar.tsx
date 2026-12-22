@@ -9,12 +9,12 @@ function Navbar() {
   const [navbarVisible, setNavbarVisible] = useState(false);
   const [responsiveNavVisible, setResponsiveNavVisible] = useState(false);
   const sectionLinks = [
-    { name: "About", link: "/#about" },
-    { name: "Experience", link: "/#experience" },
-    { name: "Work", link: "/#work" },
+    { name: "About", link: "#about" },
+    { name: "Experience", link: "#experience" },
+    { name: "Work", link: "#work" },
     {
       name: "Contact",
-      link: "/#contact",
+      link: "#contact",
     },
   ];
 
@@ -107,9 +107,9 @@ function Navbar() {
                   delay: 0.3 + index * 0.1,
                 }}
               >
-                <Link href={link} className="nav-items-list-item-link">
+                <a href={link} className="nav-items-list-item-link">
                   {name}
-                </Link>
+                </a>
               </motion.li>
             ))}
           </ul>
