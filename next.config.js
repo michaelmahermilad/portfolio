@@ -1,8 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: 'export',
+ 
+  basePath: '/portfolio',
+  assetPrefix: '/portfolio/',
   reactStrictMode: true,
  swcMinify:true,
- output:'portfolio',
  images:{unoptimized : true},
     typescript: {
       // !! WARN !!
@@ -15,3 +18,4 @@ const nextConfig = {
 
 
 module.exports = nextConfig
+
