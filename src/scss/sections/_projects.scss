@@ -1,7 +1,7 @@
 .projects {
   margin: 13rem 0 18rem 0;
   .title {
-    font-family: var(--raleway);
+    font-family: var(--sans);
     color: var(--lightest-slate);
     position: relative;
     h2 {
@@ -90,7 +90,7 @@
           width: max-content;
           color: var(--lightest-slate);
           font-size: var(--txlarge);
-          font-family: var(--raleway);
+          font-family: var(--sans);
           cursor: pointer;
           transition: 0.3s ease-in-out;
           &:hover {
@@ -102,7 +102,7 @@
           border-radius: 0.2rem;
           p {
             color: var(--light-slate);
-            font-family: var(--raleway);
+            font-family: var(--sans);
             padding: 2rem;
             text-align: end;
           }
@@ -114,7 +114,7 @@
           flex-wrap: wrap;
           &-item {
             color: var(--light-slate);
-            font-family: var(--raleway);
+            font-family: var(--sans);
           }
         }
         &-links {

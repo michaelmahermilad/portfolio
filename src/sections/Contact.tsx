@@ -21,11 +21,11 @@ function Contact() {
       }}
     >
       <h2 className="contact-title">What&apos;s Next?</h2>
-      <h2 className="contact-sub-title">Get In Touch</h2>
+      <h2 className="contact-sub-title">Get in touch</h2>
       <p className="contact-text">
-          My inbox
-        is always open. Whether you have a question or just want to say hi, I’ll
-        try my best to get back to you!
+        I&apos;m open to discussing software development opportunities and web
+        projects. If you&apos;re hiring for a role in Node.js and React/Next.js,
+        I&apos;d welcome a conversation.
       </p>
       <div className="contact-cta">
         <Button link="mailto:mikaelmaaher2017@gmail.com" text="Say Hello" />

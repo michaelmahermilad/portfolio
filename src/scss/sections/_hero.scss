@@ -13,7 +13,7 @@
   }
   &-title-large {
     font-size: var(--tgiant);
-    font-family: var(--raleway);
+    font-family: var(--sans);
     color: var(--light-slate);
   }
   &-title-sub {
@@ -23,10 +23,10 @@
     color: var(--slate);
     margin-right: 40%;
     font-size: var(--tlarge);
-    letter-spacing: 0.07rem;
-    line-height: 1.6rem;
+    letter-spacing: 0.01em;
+    line-height: 1.7;
     font-weight: 600;
-    font-family: var(--raleway);
+    font-family: var(--sans);
   }
   &-button {
     margin-top: 2rem;

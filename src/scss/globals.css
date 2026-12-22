@@ -28,6 +28,30 @@ body {
 body {
   background-color: var(--background-color);
   counter-reset: title;
+  color: var(--slate);
+  font-family: var(--sans), sans-serif;
+  font-size: var(--tbase);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--sans), sans-serif;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
 }
 
 main {

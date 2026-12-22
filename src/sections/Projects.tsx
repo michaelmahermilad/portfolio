@@ -12,10 +12,10 @@ function Projects() {
       projectName: "Space Invaders",
       projectLink: "https://games-coded.vercel.app",
       projectDescription:
-        "This is space invaders coded in pure javascript and works on Computer screen . ",
+        "A browser-based Space Invaders game built with vanilla JavaScript and the Canvas API.",
       projectTech: [
-        "Javascript",
-        "Canavas",
+        "JavaScript",
+        "Canvas API",
        
       ],
       projectExternalLinks: {
@@ -25,10 +25,10 @@ function Projects() {
     },
     {
       image: "/portfolio/11.png",
-      projectName: "E-Med-Commerce",
+      projectName: "Medical E-commerce App",
       projectLink: "https://medical-products-michaelmahermilad.vercel.app/",
       projectDescription:
-        "This is an Ecommerce app with custom Auth system , Data is stored in MongoDB , Front end and backend are hosted serperately",
+        "An e-commerce app for medical products featuring custom authentication and MongoDB storage. The frontend and backend are deployed separately.",
       projectTech: [
         "React",
         "Node.js",
@@ -43,28 +43,28 @@ function Projects() {
     },
     {
       image: "/portfolio/uu.png",
-      projectName: "Church Studies App",
-      projectLink: "https://church-app-git.vercel.app/tests",
+      projectName: "Church Study Platform",
+      projectLink: "https://stmarychurch-elmoleha.vercel.app/form",
       projectDescription:
-        "This website has integrated QR attendance system , admin upload center , Integrated excel quizes system ,Google firebase Auth ",
+        "A church platform with QR-based attendance, an admin upload area, an Excel-based quiz system, and Authentication , Whatsapp integration.",
       projectTech: [
-        "React","Firebase" ,"Styled components" ,"React QR"  
+        "Next.js" ,"Styled components" , "Tailwind CSS"  ,     "React QR"
      
       ],
       projectExternalLinks: {
         github: "",
-        externalLink: "https://church-app-git.vercel.app/tests",
+        externalLink: "https://stmarychurch-elmoleha.vercel.app/form",
       },
     },
     
     {
       image: "/portfolio/4.png",
-      projectName: "Shoppy Assests",
+      projectName: "Shoppy Assets",
       projectLink: "https://charts-code.vercel.app/orders",
       projectDescription:
-        " Here are some examples where Sysfusion library is used.",
+        "An interactive React dashboard demonstrating data visualizations built with the Sysfusion library.",
       projectTech: [
-        "React","Javascript", "Sysfusion"
+        "React",        "JavaScript", "Sysfusion"
        
       ],
       projectExternalLinks: {
@@ -78,12 +78,12 @@ function Projects() {
       projectName: "Nike Store",
       projectLink: "https://michaelmahermilad.github.io/Nike/#reviews",
       projectDescription:
-        "Simple Ui for Nike store using Sass and swipper.js",
+        "A Nike-inspired storefront UI built with Sass, Swiper.js, and JavaScript.",
       projectTech: [
-        "HTML",,
+        "HTML",
         "Sass",
-        "Swipper.js",
-        "Javascript"
+        "Swiper.js",
+        "JavaScript"
       
       ],
       projectExternalLinks: {

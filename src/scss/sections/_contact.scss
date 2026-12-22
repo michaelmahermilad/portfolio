@@ -20,16 +20,16 @@
   }
   .contact-sub-title {
     font-size: var(--tgiant);
-    font-family: var(--raleway);
+    font-family: var(--sans);
     color: var(--light-slate);
   }
   .contact-text {
     color: var(--slate);
     font-size: var(--tlarge);
-    letter-spacing: 0.07rem;
-    line-height: 1.6rem;
+    letter-spacing: 0.01em;
+    line-height: 1.7;
     font-weight: 500;
-    font-family: var(--raleway);
+    font-family: var(--sans);
     text-align: center;
   }
   .contact-cta {

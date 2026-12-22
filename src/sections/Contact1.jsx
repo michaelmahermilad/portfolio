@@ -12,7 +12,7 @@ const Contact1 = () => {
 	  if (validator.isEmail(email)) {
 		setEmailError('')
 	  } else {
-		setEmailError(' Email is invaild ')
+		setEmailError('Please enter a valid email address.')
 	  }
 	}
 	const [result,setResult]=useState(false);
@@ -48,7 +48,7 @@ const Contact1 = () => {
 				<div className='contact-form'>
 					<div className='card'>
 						<h2  >
-							Lets work <span className='blue'>Together ❤️
+							Let&apos;s work <span className='blue'>together
                       {!emailError && result?  " Done ! 🎉  ":null}
                     	 
        {emailError} 
@@ -65,10 +65,10 @@ const Contact1 = () => {
 								 required
 								
 								
-								  id='' placeholder='Enter name' />
+								  id='' placeholder='Your name' />
 							</div>
 							<div className='form-group'>
-								<input     id='' placeholder='Enter email' 
+								<input id='' placeholder='Your email'
 								
 								onChange={(e) => validateEmail(e)}
                    
@@ -78,7 +78,7 @@ const Contact1 = () => {
 								required/>
 							</div>
 							<div className='form-group'>
-								<input type='text'   id='' 	required	name="sub" placeholder='Enter subject' />
+								<input type='text'   id='' 	required	name="sub" placeholder='Subject' />
 							</div>
 							<div className='form-group'>
 								<textarea
@@ -87,13 +87,13 @@ const Contact1 = () => {
 									id=''
 									name="message"
 								required
-									placeholder='Enter message'
+									placeholder='Your message'
 									cols={40}
 									rows={8}
 								/>
 							</div>
 							<div className='form-group'>
-								<button className='btn7'>Submit</button>
+								<button className='btn7'>Send message</button>
 							</div>
 	
 		    

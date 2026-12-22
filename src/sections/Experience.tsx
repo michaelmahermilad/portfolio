@@ -15,42 +15,39 @@ function Experience() {
   const expereinces = [
     {
       name: "Giza Systems",
-      role: "APM Engineer / Developer",
+      role: "APM Engineer",
       url: "https://gizasystems.com/",
       start: "January 2023",
       end: "Present",
       shortDescription: [
-        "I had experience working in corporate settings like ADNOC where process is driving environment work , my role was to monitor applications performance and contact with Incident managers to notifty about Critical events.",
-        "In  addition to my past experience as a developer , I had the opportunity to gain Development Certification form Dynatrace Platform.",
-        "Throughout my work, I've utilized various knowledges to understand Application Performance issues and how to enhance apps.",
-        "I've understood Deployments of Docker and kubernetes , AWS and many infra aspects .",
-         "Additionally, I've joined the client meetings who are mainly communicating in Engilsh .",
+        "Monitored application performance in enterprise environments, including an ADNOC client engagement, and notified incident managers of critical events.",
+        "Earned the Dynatrace Certified Developer certification.",
+        "Used APM data to investigate performance issues and help teams understand application behavior.",
+        "Developed familiarity with Docker, Kubernetes, and AWS deployment and infrastructure concepts.",
+        "Participated in English-language client meetings.",
       ],
     },
     {
       name: "Truemega",
       role: "APM Engineer",
       url: "https://www.adnoc.ae/",
-      start: " Sept 2022",
-      end: "Jan 2023",
+      start: "September 2022",
+      end: "January 2023",
       shortDescription: [
-        "I got Dynatrace Associate certification after joining where I found it so interesting to view stacks from the APM Engineer wide range prespective .",
+        "Earned the Dynatrace Associate certification and developed an interest in application performance monitoring.",
       ],
 
     }
     ,
     {
-      name: "Self Studies",
-      role: " Developer",
+      name: "Independent",
+      role: "Web Development Projects",
       url: "",
       start: "2019",
-      end: "2055",
+      end: "Present",
       shortDescription: [
-        "Upon graduating from Computer science Ain shams , I began creating content on Web, with the aim of leveraging my skills to cope with the age technologies",
-        "I learned how to implement Advanced Authentication: Implement JWT, Firebase, and Google OAuth for secure and seamless user access"
-         ,"Real-world CRUD Operations: Create, read, update, and delete property listings using Node- MongoDB.",
-        "💡 User-friendly Features: Enhance the user experience with image uploads, property listing management, and more.",
-        "I dived deep into the wold of Javascript Games , Objects Physics , Animations , Three Dimensions libraries."
+        "Developed independent web projects alongside my APM career.",
+        "Built websites for personal practice and community use, including a site for my church and this portfolio.",
     
 
       ],
@@ -74,7 +71,7 @@ function Experience() {
       }}
     >
       <div className="title">
-        <h2>Where I&apos;ve Worked</h2>
+        <h2>Experience &amp; Projects</h2>
       </div>
       <div className="container">
         <ul className="exp-slider">

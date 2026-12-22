@@ -17,7 +17,7 @@ function Hero() {
           delay: 0.6,
         }}
       >
-        Hi my name is
+        Hi, my name is
       </motion.h1>
       <motion.h2
         className="hero-title-large"
@@ -41,7 +41,7 @@ function Hero() {
           delay: 1.05,
         }}
       >
-       I craft things for the web
+       I build for the web
        
       </motion.h3>
       <motion.p
@@ -54,9 +54,10 @@ function Hero() {
           delay: 1.35,
         }}
       >
-        I&apos;m a software engineer with expertise in creating top-notch
-        digital experiences. My current focus is on developing products 
-        centered around user needs. 
+        I&apos;m an APM Engineer with four years of experience in application
+        performance and a Dynatrace Certified Developer. Through personal and
+        community projects, I&apos;ve been building web development experience
+        with React and Node.js.
  
       </motion.p>
       
@@ -78,12 +79,17 @@ function Hero() {
       
       options={{
       
-          strings: ["I am a Mern Stack Developer", "I am building Backend endpoints","Dynatrace APM Engineer & Developer" ,   "I am a React Native Developer"] ,
+          strings: [
+            "APM Engineer | Dynatrace Certified Developer",
+            "Building web projects with React and Node.js",
+            "Focused on full-stack web development",
+            "Interested in React Native development",
+          ],
           autoStart: true,
           delay:100,
           loop: true,
          
-      cursor:";"
+      cursor:"|"
        }}
   />
  
@@ -101,7 +107,7 @@ function Hero() {
         }}
       >
         <Button
-          text="Check out my resume "
+          text="View my resume"
            link="https://michael-maher-milad.web.app/michael-maher-milad.pdf"
         />
       </motion.div>

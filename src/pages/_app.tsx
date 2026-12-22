@@ -1,9 +1,13 @@
 import "@/scss/globals.css";
 import "@/scss/index.scss";
 import type { AppProps } from "next/app";
-import { Raleway, Fira_Code } from "next/font/google";
+import { DM_Sans, Fira_Code } from "next/font/google";
 
-const raleway = Raleway({ subsets: ["latin"] });
+const dmSans = DM_Sans({
+  weight: ["400", "500", "700"],
+  subsets: ["latin"],
+  display: "swap",
+});
 const firaCode = Fira_Code({
   weight: ["300", "400", "500", "600", "700"],
   subsets: ["latin"],
@@ -14,7 +18,7 @@ export default function App({ Component, pageProps }: AppProps) {
     <>
       <style jsx global>{`
         :root {
-          --raleway: ${raleway.style.fontFamily};
+          --sans: ${dmSans.style.fontFamily};
           --fira-code: ${firaCode.style.fontFamily};
         }
       `}</style>
