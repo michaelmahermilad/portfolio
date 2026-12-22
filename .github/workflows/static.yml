@@ -33,7 +33,7 @@ jobs:
         run: npm ci # Use 'yarn install' or 'pnpm install' if you don't use npm
         
       - name: Build with Next.js
-        run: npx next build
+        run: npm run build
         
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
